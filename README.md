@@ -1,6 +1,6 @@
 # Frogger
 
-A top-down road-crossing game inspired by Frogger, made with Godot 4 and GDScript. Dodge the traffic and reach the market at the top of the city as fast as you can.
+A road-crossing game built with Godot 4 that times each run and keeps your best time.
 
 ![Gameplay of Dodgy Carsie](media/gameplay.gif)
 
